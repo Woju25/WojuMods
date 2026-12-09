@@ -93,3 +93,36 @@ body:before{background-image:linear-gradient(var(--grid-line) 1px,transparent 1p
 :root[data-theme="mechanic"] .outfit-switch{box-shadow:0 10px 30px rgba(60,68,78,.12)}
 @media(max-width:850px){.theme-nav-toggle{align-self:flex-start;margin-top:12px}}
 @media(max-width:650px){.style-heading{top:55px;left:14px}.style-heading strong{font-size:11px}.theme-nav-toggle{width:100%;text-align:center;margin-top:12px}.hero-stage .theme-switch{bottom:43px}}
+
+
+/* Global theme polish: both visual styles apply consistently across every page */
+:root[data-theme="mechanic"] .site-header{box-shadow:0 8px 30px rgba(70,78,90,.06)}
+:root[data-theme="mechanic"] .nav-links a{color:#596371}
+:root[data-theme="mechanic"] .nav-links a:hover,
+:root[data-theme="mechanic"] .nav-links a.active{color:#98712e}
+:root[data-theme="mechanic"] .theme-nav-toggle{background:rgba(255,255,255,.62);box-shadow:0 3px 14px rgba(70,78,90,.08)}
+:root[data-theme="mechanic"] .page-hero{border-color:var(--line)}
+:root[data-theme="mechanic"] .price-list,
+:root[data-theme="mechanic"] .price-group{border-color:var(--line)}
+:root[data-theme="mechanic"] .price-title h2,
+:root[data-theme="mechanic"] .service-card h3,
+:root[data-theme="mechanic"] .note-card h3,
+:root[data-theme="mechanic"] .portfolio-panel h3{color:var(--text)}
+:root[data-theme="mechanic"] .price-items b{color:#896629}
+:root[data-theme="mechanic"] .button-outline{border-color:#b8bec7;color:#343b45;background:rgba(255,255,255,.45)}
+:root[data-theme="mechanic"] .text-link{color:#8b682d;border-color:#c8ae78}
+:root[data-theme="mechanic"] .note-card{box-shadow:0 8px 28px rgba(70,78,90,.045)}
+:root[data-theme="mechanic"] .ambient-one,
+:root[data-theme="mechanic"] .ambient-two{opacity:.09}
+:root[data-theme="mechanic"] .nav-links{background:var(--header-bg)}
+:root[data-theme="nightrunner"] .nav-links{background:var(--header-bg)}
+:root[data-theme="nightrunner"] .button-outline{border-color:var(--line);color:var(--text)}
+:root[data-theme="nightrunner"] .page-hero,
+:root[data-theme="nightrunner"] .price-list,
+:root[data-theme="nightrunner"] .price-group{border-color:var(--line)}
+.theme-nav-toggle{transition:background .25s,border-color .25s,color .25s,box-shadow .25s}
+.hero-stage,.service-card,.note-card,.portfolio-panel,.button{transition:background .35s,border-color .35s,color .35s,box-shadow .35s,transform .2s}
+@media(max-width:650px){
+  .nav-links{background:var(--header-bg);border-color:var(--line)}
+  :root[data-theme="mechanic"] .nav-links{background:rgba(245,247,249,.98)}
+}

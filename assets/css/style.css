@@ -23,7 +23,7 @@ body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;bac
 .character-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:rgba(212,183,123,.3);font:700 90px var(--font-head);z-index:0}
 .character-placeholder small{font:9px var(--font-head);letter-spacing:2px}
 .stage-side-code{position:absolute;right:18px;top:42%;font:600 8px/2 var(--font-head);letter-spacing:1.4px;color:#81735b;text-align:right;z-index:4}
-.stage-scan{position:absolute;z-index:3;left:0;right:0;top:25%;height:1px;background:linear-gradient(90deg,transparent,rgba(240,217,167,.7),transparent);box-shadow:0 0 14px rgba(212,183,123,.45);opacity:.65;animation:woju-scan 7s linear infinite}
+.stage-scan{position:absolute;z-index:3;left:0;right:0;top:25%;height:1px;background:linear-gradient(90deg,transparent,rgba(240,217,167,.7),transparent);box-shadow:0 0 14px rgba(212,183,123,.45);opacity:.65;animation:wojuscan 7s linear infinite}
 .outfit-switch{position:absolute;z-index:6;bottom:48px;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:5px;background:rgba(17,16,15,.9);border:1px solid rgba(212,183,123,.25);backdrop-filter:blur(12px);width:min(390px,calc(100% - 36px))}
 .outfit-option{position:relative;flex:1;min-width:0;border:1px solid transparent;background:transparent;color:#938a7e;padding:9px 10px;text-align:left;font:600 9px var(--font-head);letter-spacing:.7px;cursor:pointer;transition:.2s}
 .outfit-option>span:nth-child(2){display:block;white-space:nowrap}.outfit-option b{color:var(--gold);margin-right:4px}

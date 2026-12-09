@@ -1,22 +1,25 @@
 # Woju Mods Website
 
-Official website for Woju Mods, hosted with GitHub Pages.
+Official Woju Mods website hosted with GitHub Pages.
 
 ## Pages
 - Home: `index.html`
-- Commission information and base pricing: `pages/commission.html`
+- Commission information and pricing: `pages/commission.html`
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. Once deployment finishes, the website will be available at:
-   https://woju25.github.io/WojuMods/
+## Official Woju character artwork
 
-## To customize
+The homepage outfit selector expects these two image files:
+- `assets/images/woju-mechanic.webp`
+- `assets/images/woju-nightrunner.webp`
+
+Upload the official Mechanic and Nightrunner outfit artwork to those exact paths. Transparent WebP or PNG images are recommended. Until both images are uploaded, the character panel displays its fallback state.
+
+## Publish
+GitHub Pages source: branch `main`, folder `/(root)`.
+Website: https://woju25.github.io/WojuMods/
+
+## Customize
 - Main styles: `assets/css/style.css`
-- Navigation and year script: `assets/js/main.js`
-- Replace the Discord placeholder in `pages/commission.html` with your actual invite/contact link.
-- Add real portfolio images and project entries when ready.
-
-No build tools or dependencies are required.
+- Interactions: `assets/js/main.js`
+- Homepage content: `index.html`
+- Commission content: `pages/commission.html`

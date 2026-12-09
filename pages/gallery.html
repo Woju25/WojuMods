@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11100f">
+<meta name="description" content="Browse Wuthering Waves Resonator mods by Woju Mods. Like mods and open their YouTube showcases.">
+<title>WuWa Mods Gallery — Woju Mods</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("woju-theme")||"mechanic"}catch(e){document.documentElement.dataset.theme="mechanic"}</script>
+<link rel="stylesheet" href="../assets/css/style.css"><script defer src="../assets/js/main.js"></script><script defer src="../assets/js/gallery.js"></script>
+</head>
+<body class="gallery-page">
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="scanline-overlay"></div>
+<header class="site-header"><a class="brand" href="../index.html"><span class="brand-mark">W<span>.</span></span><span class="brand-name">WOJU <b>MODS</b></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+<nav class="nav-links"><a href="../index.html#home">Home</a><a href="../index.html#about">About</a><a class="active" href="gallery.html">Gallery</a><a href="commission.html">Commission</a><a href="../index.html#contact" class="nav-contact">Contact ↗</a><button class="theme-nav-toggle" type="button" aria-label="Switch website theme"><span class="theme-nav-icon">◐</span> <span class="theme-nav-label">STYLE: MECHANIC</span></button></nav></header>
+<main>
+<section class="gallery-hero section-wrap"><div class="section-kicker">WOJU MODS / PROJECT DATABASE</div><div class="gallery-hero-row"><div><h1>WUWA MODS<br><em>GALLERY.</em></h1><p>Explore custom Wuthering Waves Resonator outfits and character mods. Like your favorites and visit the YouTube showcase for download information.</p></div><div class="gallery-status"><span class="status-dot"></span> ARCHIVE SYSTEM ONLINE<br><b>YOUTUBE DISTRIBUTION</b></div></div>
+<div class="gallery-toolbar"><label class="gallery-search"><span>⌕</span><input id="mod-search" type="search" placeholder="Search Resonator or mod name..." autocomplete="off"></label><button class="login-button" id="login-open" type="button">SIGN IN <span>↗</span></button></div></section>
+<section class="gallery-section section-wrap">
+<div class="section-kicker">01 / COMMUNITY RANKINGS</div>
+<div class="ranking-grid">
+<a class="ranking-card" href="#ranking-most-liked" data-scroll-target="ranking-most-liked"><span class="ranking-icon">♡</span><span class="ranking-label">MOST LIKED</span><small>All-time community favorites</small><b>VIEW RANKING ↗</b></a>
+<a class="ranking-card" href="#ranking-most-downloaded" data-scroll-target="ranking-most-downloaded"><span class="ranking-icon">⇩</span><span class="ranking-label">MOST DOWNLOADED</span><small>Most YouTube download-link clicks</small><b>VIEW RANKING ↗</b></a>
+<a class="ranking-card" href="#ranking-week" data-scroll-target="ranking-week"><span class="ranking-icon">✦</span><span class="ranking-label">STAR OF THIS WEEK</span><small>Top likes in the last 7 days</small><b>VIEW RANKING ↗</b></a>
+<a class="ranking-card" href="#ranking-month" data-scroll-target="ranking-month"><span class="ranking-icon">✧</span><span class="ranking-label">STAR OF THIS MONTH</span><small>Top likes this calendar month</small><b>VIEW RANKING ↗</b></a>
+</div>
+<div class="gallery-section-heading"><div><div class="section-kicker">02 / RESONATOR INDEX</div><h2>CHARACTER <em>GALLERY.</em></h2></div><p>Select a Resonator to browse their available outfit mods.</p></div>
+<div class="character-filter" id="character-filter"><button class="filter-chip active" data-character="all">ALL RESONATORS</button><button class="filter-chip" data-character="Aemeath">AEMEATH</button><button class="filter-chip" data-character="Lynae">LYNAE</button><button class="filter-chip" data-character="Hsin">HSIN</button><button class="filter-chip" data-character="Lily">LILY</button><button class="filter-chip" data-character="Carlotta">CARLOTTA</button><button class="filter-chip" data-character="Cantarella">CANTARELLA</button></div>
+<div class="gallery-section-heading compact"><div><div class="section-kicker" id="active-category-label">ALL RESONATORS / MOD ARCHIVE</div><h2 id="active-category-title">LATEST <em>RELEASES.</em></h2></div><span class="result-count" id="result-count">0 MODS</span></div>
+<div class="mod-grid" id="mod-grid">
+<article class="mod-card mod-placeholder"><div class="mod-art-placeholder"><span>WJ // MOD DATA</span><b>RESONATOR<br>PREVIEW</b><small>MOD ENTRY AWAITING CONTENT</small></div><div class="mod-card-info"><div class="mod-meta">CHARACTER / MOD CATEGORY</div><h3>Gallery preview card</h3><p>Real mod entries will appear here when their details and YouTube links are added.</p><div class="mod-card-actions"><span class="like-count">♡ — LIKES</span><button class="download-link" disabled>DOWNLOAD IN YOUTUBE DESCRIPTION ↗</button></div></div></article>
+</div>
+</section>
+<section class="gallery-section section-wrap ranking-lists">
+<div class="ranking-list" id="ranking-most-liked"><div class="gallery-section-heading compact"><div><div class="section-kicker">RANKING / ALL TIME</div><h2>MOST <em>LIKED.</em></h2></div></div><p>Mods will be ranked by their total unique likes.</p></div>
+<div class="ranking-list" id="ranking-most-downloaded"><div class="gallery-section-heading compact"><div><div class="section-kicker">RANKING / ALL TIME</div><h2>MOST <em>DOWNLOADED.</em></h2></div></div><p>Counts one YouTube-link click per signed-in user per mod.</p></div>
+<div class="ranking-list" id="ranking-week"><div class="gallery-section-heading compact"><div><div class="section-kicker">RANKING / LAST 7 DAYS</div><h2>STAR OF THIS <em>WEEK.</em></h2></div></div><p>Based on unique likes received in the last 7 days.</p></div>
+<div class="ranking-list" id="ranking-month"><div class="gallery-section-heading compact"><div><div class="section-kicker">RANKING / THIS MONTH</div><h2>STAR OF THIS <em>MONTH.</em></h2></div></div><p>Based on unique likes received this calendar month.</p></div>
+</section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="../index.html"><span class="brand-mark">W<span>.</span></span><span class="brand-name">WOJU <b>MODS</b></span></a><span>WUTHERING WAVES MODDING & CUSTOM RESONATOR OUTFITS</span><span>© <span id="year"></span> WOJU MODS</span></footer>
+<div class="auth-modal" id="auth-modal" aria-hidden="true"><div class="auth-backdrop" data-auth-close></div><section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title"><button class="auth-close" type="button" data-auth-close aria-label="Close">×</button><div class="section-kicker">WOJU MODS / MEMBER ACCESS</div><h2 id="auth-title">SIGN IN TO<br><em>INTERACT.</em></h2><p>Sign in to like mods and count one YouTube download-link click per mod.</p><button class="google-auth" id="google-signin" type="button">◎ CONTINUE WITH GOOGLE</button><div class="auth-divider"><span>OR USE EMAIL</span></div><form id="email-auth-form"><label>Email<input type="email" id="auth-email" required placeholder="you@example.com"></label><label>Password<input type="password" id="auth-password" required minlength="6" placeholder="At least 6 characters"></label><button class="button button-primary auth-submit" id="email-submit" type="submit">SIGN IN ↗</button></form><button class="auth-mode" id="auth-mode" type="button">New here? Create an account</button><p class="auth-feedback" id="auth-feedback" aria-live="polite">Authentication will be enabled after the Woju Supabase project is connected.</p></section></div>
+</body></html>
